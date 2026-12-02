@@ -36,6 +36,6 @@ The main objective of this project is to develop a simple personal information c
 ```text
 Personal-Data-Collector/
 │
-├── <your-python-file>.py
+├── <main.py>.py
 ├── README.md
-└── <your-output-screenshot>.png
+└── <output>.png
